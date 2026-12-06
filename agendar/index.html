@@ -1,50 +1,83 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta name="robots" content="noindex, follow">
   <meta charset="UTF-8">
-  <!-- Fallback sem JavaScript: redireciona em 3 s -->
-  <meta http-equiv="refresh" content="3;url=https://www.doctoralia.com.br/perfil/joice-dicro">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
   <title>Agendamento Online – Dicró Odontologia</title>
+  <meta name="description" content="Agende sua consulta na Dicró Odontologia, no Centro de Mesquita/RJ. Escolha o melhor horário ou fale conosco no WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Lato', Arial, sans-serif; color: #2b2b2b; background: #faf8f5; }
+    .container { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; text-align: center; }
+    .brand { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 700; color: #1f6f5c; margin: 0 0 8px; }
+    h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 30px; margin: 0 0 8px; color: #222; }
+    .subtitle { font-size: 16px; color: #555; margin: 0 0 28px; }
+    .widget { background: #fff; border: 1px solid #e8e2da; border-radius: 12px; padding: 20px 16px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    .whatsapp { margin-top: 28px; }
+    .wa-button { display: inline-block; background: #25d366; color: #fff; font-weight: 700; font-size: 17px; text-decoration: none; padding: 14px 28px; border-radius: 999px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+    .wa-button:hover { background: #1eb856; }
+    .wa-note { font-size: 14px; color: #666; margin: 12px 0 0; }
+    footer { margin-top: 36px; font-size: 13px; color: #888; }
+    footer a { color: #1f6f5c; }
+  </style>
 </head>
 <body>
-  <p>Redirecionando para o agendamento online...</p>
-  <p><a href="https://www.doctoralia.com.br/perfil/joice-dicro">Clique aqui se não for redirecionado</a></p>
+  <main class="container">
+    <p class="brand">Dicró Odontologia</p>
+    <h1>Agende sua consulta</h1>
+    <p class="subtitle">Escolha o melhor horário abaixo ou, se preferir, fale conosco no WhatsApp.</p>
+
+    <section class="widget">
+      <a id="zl-url" class="zl-url" href="https://www.doctoralia.com.br/perfil/joice-dicro" rel="nofollow" data-zlw-doctor="joice-dicro" data-zlw-type="big_with_calendar" data-zlw-opinion="false" data-zlw-hide-branding="true" data-zlw-saas-only="true" data-zlw-a11y-title="Widget de marcação de consultas médicas">Marque uma consulta</a>
+      <script>!function($_x,_s,id){var js,fjs=$_x.getElementsByTagName(_s)[0];if(!$_x.getElementById(id)){js = $_x.createElement(_s);js.id = id;js.src = "//platform.docplanner.com/js/widget.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","zl-widget-s");</script>
+    </section>
+
+    <section class="whatsapp">
+      <a class="wa-button" href="https://wa.me/5521971600874">Falar conosco no WhatsApp</a>
+      <p class="wa-note">(21) 97160-0874 · Seg a sex, 9h às 18h · Sáb, 9h às 13h</p>
+    </section>
+
+    <footer>
+      <p>Rua Jorge Lima, 3 – Loja A, Centro, Mesquita/RJ · Dra. Joice Dicró — CRO-RJ 055701</p>
+      <p><a href="https://www.dicro.com.br/">Voltar ao site</a></p>
+    </footer>
+  </main>
+
   <script>
   (function () {
-    var DESTINO = 'https://www.doctoralia.com.br/perfil/joice-dicro';
-    var foi = false;
-    function ir() { if (foi) return; foi = true; window.location.replace(DESTINO); }
-    // Segurança: o agendamento nunca espera mais de 1,2 s pelo Analytics
-    setTimeout(ir, 1200);
-
-    // Evita contagem dupla sem janela de tempo: o script do site acrescenta ?ag=b
-    // somente no clique do botão (que já foi contado). Qualquer outro acesso conta.
+    // Evita contagem dupla: o script do site acrescenta ?ag=b somente no clique
+    // do botão (que já foi contado). Qualquer outro acesso conta.
     var interno = false;
     try { interno = new URLSearchParams(location.search).get('ag') === 'b'; } catch (e) {}
-    if (interno) { ir(); return; }
+    if (interno) { return; }
 
     try {
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { dataLayer.push(arguments); };
       gtag('js', new Date());
       // page_view com a URL completa (UTM, gclid etc.) para o GA4 registrar a origem do acesso.
-      // Só acontece aqui, nos acessos de fora do site; cliques internos (?ag=b) saem acima sem enviar nada.
       gtag('config', 'G-B7SREJMBQ6', { anonymize_ip: true, send_page_view: true });
       gtag('event', 'agendamento_online_click', {
         event_category: 'Agendamento',
         event_label: 'Agendamento online',
-        origem: 'acesso_direto',
-        transport_type: 'beacon',
-        event_callback: ir,
-        event_timeout: 1000
+        origem: 'acesso_direto'
       });
       var s = document.createElement('script');
       s.async = true;
       s.src = 'https://www.googletagmanager.com/gtag/js?id=G-B7SREJMBQ6';
-      s.onerror = ir;
       document.head.appendChild(s);
-    } catch (e) { ir(); }
+    } catch (e) {}
+
+    var wa = document.querySelector('.wa-button');
+    if (wa) {
+      wa.addEventListener('click', function () {
+        try { gtag('event', 'whatsapp_click', { event_category: 'Agendamento', event_label: 'WhatsApp agendamento' }); } catch (e) {}
+      });
+    }
   })();
   </script>
 </body>
