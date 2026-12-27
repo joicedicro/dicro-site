@@ -110,89 +110,172 @@ document.addEventListener('DOMContentLoaded', function() {
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Dicró Odontologia",
-  "url": "https://www.dicro.com.br",
-  "telephone": "+5521971600874",
-  "image": [
-    "https://www.dicro.com.br/recepcao-fundo.jpg",
-    "https://www.dicro.com.br/recepcao2.jpg",
-    "https://www.dicro.com.br/fachada2.jpg"
-  ],
-  "logo": "https://www.dicro.com.br/logo-dicro.png",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Rua Jorge Lima, 3 — Loja A, Centro",
-    "addressLocality": "Mesquita",
-    "addressRegion": "RJ",
-    "postalCode": "26551-230",
-    "addressCountry": "BR"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": -22.7826359,
-    "longitude": -43.4275274
-  },
-  "openingHoursSpecification": [
+  "@graph": [
     {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
+      "@type": "Dentist",
+      "@id": "https://www.dicro.com.br/#clinica",
+      "name": "Dicró Odontologia",
+      "url": "https://www.dicro.com.br/",
+      "description": "Clínica odontológica no Centro de Mesquita, RJ, com clínica geral, ortodontia, próteses e clareamento. Implantes e tratamento de canal, quando indicados, são realizados por profissionais parceiros habilitados.",
+      "telephone": "+5521971600874",
+      "email": "atendimento@dicro.com.br",
+      "image": [
+        "https://www.dicro.com.br/recepcao-fundo.jpg",
+        "https://www.dicro.com.br/recepcao2.jpg",
+        "https://www.dicro.com.br/fachada2.jpg"
       ],
-      "opens": "09:00",
-      "closes": "18:00"
+      "logo": "https://www.dicro.com.br/logo-dicro.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Jorge Lima, 3 — Loja A, Centro",
+        "addressLocality": "Mesquita",
+        "addressRegion": "RJ",
+        "postalCode": "26551-230",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -22.7826359,
+        "longitude": -43.4275274
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Mesquita",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Rio de Janeiro"
+        }
+      },
+      "founder": {
+        "@id": "https://www.dicro.com.br/#joice-dicro"
+      },
+      "sameAs": [
+        "https://www.instagram.com/dicro.odontologia/",
+        "https://www.google.com/maps/place/?q=place_id:ChIJo-snEwBnmQAR_3cuxIru0TM"
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Dicr%C3%B3%20Odontologia&query_place_id=ChIJo-snEwBnmQAR_3cuxIru0TM",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Agendamento e atendimento",
+        "telephone": "+5521971600874",
+        "email": "atendimento@dicro.com.br",
+        "url": "https://www.dicro.com.br/localizacao/"
+      }
     },
     {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Saturday"
-      ],
-      "opens": "09:00",
-      "closes": "13:00"
+      "@type": "Person",
+      "@id": "https://www.dicro.com.br/#joice-dicro",
+      "name": "Dra. Joice Dicró",
+      "url": "https://www.dicro.com.br/dra-joice-dicro/",
+      "image": "https://www.dicro.com.br/joice.jpg",
+      "description": "Cirurgiã-dentista e responsável técnica da Dicró Odontologia em Mesquita, RJ. CRO-RJ 055701.",
+      "jobTitle": "Cirurgiã-Dentista e responsável técnica",
+      "identifier": "CRO-RJ 055701",
+      "worksFor": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Registro profissional CRO-RJ 055701",
+        "credentialCategory": "Registro profissional",
+        "identifier": "CRO-RJ 055701"
+      },
+      "sameAs": [
+        "https://www.doctoralia.com.br/perfil/joice-dicro"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dicro.com.br/#website",
+      "name": "Dicró Odontologia",
+      "url": "https://www.dicro.com.br/",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.dicro.com.br/implante-dentario-mesquita/#webpage",
+      "url": "https://www.dicro.com.br/implante-dentario-mesquita/",
+      "about": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "name": "Implante dentário em Mesquita, RJ | Dicró Odontologia",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://www.dicro.com.br/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.dicro.com.br/implante-dentario-mesquita/#servico"
+      },
+      "breadcrumb": {
+        "@id": "https://www.dicro.com.br/implante-dentario-mesquita/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.dicro.com.br/implante-dentario-mesquita/#servico",
+      "name": "Avaliação para implante dentário",
+      "serviceType": "Implante dentário",
+      "description": "Avaliação inicial na clínica; quando indicado, o procedimento é realizado por cirurgião-dentista parceiro habilitado.",
+      "url": "https://www.dicro.com.br/implante-dentario-mesquita/",
+      "provider": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Mesquita",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Rio de Janeiro"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.dicro.com.br/implante-dentario-mesquita/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.dicro.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Implante dentário",
+          "item": "https://www.dicro.com.br/implante-dentario-mesquita/"
+        }
+      ]
     }
-  ],
-  "employee": {
-    "@type": "Person",
-    "@id": "https://www.dicro.com.br/#joice-dicro",
-    "name": "Dra. Joice Dicró",
-    "jobTitle": "Cirurgiã-Dentista",
-    "identifier": "CRO-RJ 055701",
-    "worksFor": {
-      "@id": "https://www.dicro.com.br/#clinica"
-    }
-  },
-  "sameAs": [
-    "https://www.instagram.com/dicro.odontologia/",
-    "https://www.facebook.com/dicro.odontologia",
-    "https://www.google.com/maps/place/?q=place_id:ChIJo-snEwBnmQAR_3cuxIru0TM"
-  ],
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Dicr%C3%B3%20Odontologia&query_place_id=ChIJo-snEwBnmQAR_3cuxIru0TM",
-  "@id": "https://www.dicro.com.br/#clinica",
-  "areaServed": {
-    "@type": "City",
-    "name": "Mesquita",
-    "containedInPlace": {
-      "@type": "State",
-      "name": "Rio de Janeiro"
-    }
-  }
+  ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://www.dicro.com.br/implante-dentario-mesquita/#webpage",
-  "url": "https://www.dicro.com.br/implante-dentario-mesquita/",
-  "about": {
-    "@id": "https://www.dicro.com.br/#clinica"
-  }
-}
-</script>
+
 <script src="/js/agendamento.js" defer></script>
 </head>
 <body>
@@ -201,6 +284,7 @@ document.addEventListener('DOMContentLoaded', function() {
   <div class="brand-sub">Mesquita / RJ</div>
 </header>
 <section class="hero">
+  <nav aria-label="Você está aqui" style="font-size:.85rem;margin-bottom:12px"><a href="/" style="color:inherit">Início</a> / <span aria-current="page">Implante dentário</span></nav>
   <h1>Implante dentário em Mesquita, RJ</h1>
   <p>A avaliação inicial para implante dentário é feita na Dicró Odontologia, no Centro de Mesquita. Quando indicado, o procedimento é realizado por cirurgião-dentista parceiro habilitado. <a href="/localizacao/">Veja como chegar à clínica</a>.</p>
   <a class="btn-wa" href="https://api.whatsapp.com/send/?phone=5521971600874&text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20sobre%20implante%20dent%C3%A1rio.&type=phone_number&app_absent=0">
@@ -267,9 +351,9 @@ document.addEventListener('DOMContentLoaded', function() {
   <p><strong style="color:#e2e8f0;">Dicró Odontologia</strong></p>
   <p>Dra. Joice Dicró · CRO-RJ 055701 · Mesquita / RJ</p>
   <p><a href="https://www.dicro.com.br">www.dicro.com.br</a></p>
-<p>Rua Jorge Lima, 3 — Loja A, Centro — Mesquita/RJ</p>
+<p>Rua Jorge Lima, 3 — Loja A, Centro — Mesquita/RJ, CEP 26551-230</p>
 <p>Segunda a sexta, 9h às 18h · Sábado, 9h às 13h · Domingo: fechado</p>
-<p>WhatsApp: <a href="https://wa.me/5521971600874">(21) 97160-0874</a></p>
+<p>WhatsApp: <a href="https://wa.me/5521971600874">(21) 97160-0874</a> · E-mail: <a href="mailto:atendimento@dicro.com.br">atendimento@dicro.com.br</a></p>
 </footer>
 </body>
 </html>

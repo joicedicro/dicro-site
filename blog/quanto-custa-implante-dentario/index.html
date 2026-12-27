@@ -36,24 +36,174 @@ footer a { color: var(--gold); text-decoration: none; }
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Quanto Custa um Implante Dentário?",
-  "author": {
-    "@type": "Person",
-    "@id": "https://www.dicro.com.br/#joice-dicro",
-    "name": "Dra. Joice Dicró",
-    "url": "https://www.dicro.com.br/dra-joice-dicro/",
-    "jobTitle": "Cirurgiã-Dentista",
-    "identifier": "CRO-RJ 055701",
-    "worksFor": {
-      "@id": "https://www.dicro.com.br/#clinica"
+  "@graph": [
+    {
+      "@type": "Dentist",
+      "@id": "https://www.dicro.com.br/#clinica",
+      "name": "Dicró Odontologia",
+      "url": "https://www.dicro.com.br/",
+      "description": "Clínica odontológica no Centro de Mesquita, RJ, com clínica geral, ortodontia, próteses e clareamento. Implantes e tratamento de canal, quando indicados, são realizados por profissionais parceiros habilitados.",
+      "telephone": "+5521971600874",
+      "email": "atendimento@dicro.com.br",
+      "image": [
+        "https://www.dicro.com.br/recepcao-fundo.jpg",
+        "https://www.dicro.com.br/recepcao2.jpg",
+        "https://www.dicro.com.br/fachada2.jpg"
+      ],
+      "logo": "https://www.dicro.com.br/logo-dicro.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Jorge Lima, 3 — Loja A, Centro",
+        "addressLocality": "Mesquita",
+        "addressRegion": "RJ",
+        "postalCode": "26551-230",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -22.7826359,
+        "longitude": -43.4275274
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Mesquita",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Rio de Janeiro"
+        }
+      },
+      "founder": {
+        "@id": "https://www.dicro.com.br/#joice-dicro"
+      },
+      "sameAs": [
+        "https://www.instagram.com/dicro.odontologia/",
+        "https://www.google.com/maps/place/?q=place_id:ChIJo-snEwBnmQAR_3cuxIru0TM"
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Dicr%C3%B3%20Odontologia&query_place_id=ChIJo-snEwBnmQAR_3cuxIru0TM",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Agendamento e atendimento",
+        "telephone": "+5521971600874",
+        "email": "atendimento@dicro.com.br",
+        "url": "https://www.dicro.com.br/localizacao/"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.dicro.com.br/#joice-dicro",
+      "name": "Dra. Joice Dicró",
+      "url": "https://www.dicro.com.br/dra-joice-dicro/",
+      "image": "https://www.dicro.com.br/joice.jpg",
+      "description": "Cirurgiã-dentista e responsável técnica da Dicró Odontologia em Mesquita, RJ. CRO-RJ 055701.",
+      "jobTitle": "Cirurgiã-Dentista e responsável técnica",
+      "identifier": "CRO-RJ 055701",
+      "worksFor": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Registro profissional CRO-RJ 055701",
+        "credentialCategory": "Registro profissional",
+        "identifier": "CRO-RJ 055701"
+      },
+      "sameAs": [
+        "https://www.doctoralia.com.br/perfil/joice-dicro"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dicro.com.br/#website",
+      "name": "Dicró Odontologia",
+      "url": "https://www.dicro.com.br/",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/#webpage",
+      "url": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/",
+      "about": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "reviewedBy": {
+        "@id": "https://www.dicro.com.br/#joice-dicro"
+      },
+      "name": "Quanto Custa um Implante Dentário? | Dicró Odontologia — Mesquita, RJ",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://www.dicro.com.br/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/#artigo"
+      },
+      "breadcrumb": {
+        "@id": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Quanto Custa um Implante Dentário?",
+      "author": {
+        "@id": "https://www.dicro.com.br/#joice-dicro"
+      },
+      "publisher": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/#webpage"
+      },
+      "about": "Implante dentário",
+      "@id": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/#artigo"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.dicro.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.dicro.com.br/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Quanto Custa um Implante Dentário?",
+          "item": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/"
+        }
+      ]
     }
-  },
-  "publisher": {
-    "@id": "https://www.dicro.com.br/#clinica"
-  },
-  "mainEntityOfPage": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/",
-  "about": "Implante dentário"
+  ]
 }
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7SREJMBQ6"></script>
@@ -66,104 +216,8 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/#webpage",
-  "url": "https://www.dicro.com.br/blog/quanto-custa-implante-dentario/",
-  "about": {
-    "@id": "https://www.dicro.com.br/#clinica"
-  },
-  "reviewedBy": {
-    "@type": "Person",
-    "@id": "https://www.dicro.com.br/#joice-dicro",
-    "name": "Dra. Joice Dicró",
-    "url": "https://www.dicro.com.br/dra-joice-dicro/",
-    "jobTitle": "Cirurgiã-Dentista",
-    "identifier": "CRO-RJ 055701",
-    "worksFor": {
-      "@id": "https://www.dicro.com.br/#clinica"
-    }
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Dicró Odontologia",
-  "url": "https://www.dicro.com.br",
-  "telephone": "+5521971600874",
-  "image": [
-    "https://www.dicro.com.br/recepcao-fundo.jpg",
-    "https://www.dicro.com.br/recepcao2.jpg",
-    "https://www.dicro.com.br/fachada2.jpg"
-  ],
-  "logo": "https://www.dicro.com.br/logo-dicro.png",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Rua Jorge Lima, 3 — Loja A, Centro",
-    "addressLocality": "Mesquita",
-    "addressRegion": "RJ",
-    "postalCode": "26551-230",
-    "addressCountry": "BR"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": -22.7826359,
-    "longitude": -43.4275274
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "18:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Saturday"
-      ],
-      "opens": "09:00",
-      "closes": "13:00"
-    }
-  ],
-  "employee": {
-    "@type": "Person",
-    "@id": "https://www.dicro.com.br/#joice-dicro",
-    "name": "Dra. Joice Dicró",
-    "url": "https://www.dicro.com.br/dra-joice-dicro/",
-    "jobTitle": "Cirurgiã-Dentista",
-    "identifier": "CRO-RJ 055701",
-    "worksFor": {
-      "@id": "https://www.dicro.com.br/#clinica"
-    }
-  },
-  "sameAs": [
-    "https://www.instagram.com/dicro.odontologia/",
-    "https://www.facebook.com/dicro.odontologia",
-    "https://www.google.com/maps/place/?q=place_id:ChIJo-snEwBnmQAR_3cuxIru0TM"
-  ],
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Dicr%C3%B3%20Odontologia&query_place_id=ChIJo-snEwBnmQAR_3cuxIru0TM",
-  "@id": "https://www.dicro.com.br/#clinica",
-  "areaServed": {
-    "@type": "City",
-    "name": "Mesquita",
-    "containedInPlace": {
-      "@type": "State",
-      "name": "Rio de Janeiro"
-    }
-  }
-}
-</script>
+
+
 <script src="/js/agendamento.js" defer></script>
 </head>
 <body>
@@ -172,7 +226,7 @@ document.addEventListener('DOMContentLoaded', function() {
   <div class="brand-sub">Mesquita / RJ</div>
 </header>
 <article>
-  <p class="breadcrumb"><a href="/">Início</a> / <a href="/blog/">Blog</a> / Implantes</p>
+  <nav class="breadcrumb" aria-label="Você está aqui"><a href="/">Início</a> / <a href="/blog/">Blog</a> / <span aria-current="page">Quanto Custa um Implante Dentário?</span></nav>
   <span class="tag">Implantes</span>
   <h1>Quanto Custa um Implante Dentário?</h1>
 
@@ -210,9 +264,9 @@ document.addEventListener('DOMContentLoaded', function() {
   <p><strong style="color:#e2e8f0;">Dicró Odontologia</strong></p>
   <p>Dra. Joice Dicró · CRO-RJ 055701 · Mesquita / RJ</p>
   <p><a href="https://www.dicro.com.br">www.dicro.com.br</a></p>
-<p>Rua Jorge Lima, 3 — Loja A, Centro — Mesquita/RJ</p>
+<p>Rua Jorge Lima, 3 — Loja A, Centro — Mesquita/RJ, CEP 26551-230</p>
 <p>Segunda a sexta, 9h às 18h · Sábado, 9h às 13h · Domingo: fechado</p>
-<p>WhatsApp: <a href="https://wa.me/5521971600874">(21) 97160-0874</a></p>
+<p>WhatsApp: <a href="https://wa.me/5521971600874">(21) 97160-0874</a> · E-mail: <a href="mailto:atendimento@dicro.com.br">atendimento@dicro.com.br</a></p>
 <p>Conheça a <a href="/dra-joice-dicro/">Dra. Joice Dicró</a>, responsável técnica da clínica (CRO-RJ 055701).</p>
 </footer>
 </body>
