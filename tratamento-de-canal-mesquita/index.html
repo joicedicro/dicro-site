@@ -35,29 +35,173 @@
     footer p { margin: .4rem 0; }
   </style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.dicro.com.br/tratamento-de-canal-mesquita/#webpage",
-        "url": "https://www.dicro.com.br/tratamento-de-canal-mesquita/",
-        "name": "Tratamento de canal em Mesquita, RJ",
-        "inLanguage": "pt-BR",
-        "mainEntity": {"@id": "https://www.dicro.com.br/tratamento-de-canal-mesquita/#servico"}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dentist",
+      "@id": "https://www.dicro.com.br/#clinica",
+      "name": "Dicró Odontologia",
+      "url": "https://www.dicro.com.br/",
+      "description": "Clínica odontológica no Centro de Mesquita, RJ, com clínica geral, ortodontia, próteses e clareamento. Implantes e tratamento de canal, quando indicados, são realizados por profissionais parceiros habilitados.",
+      "telephone": "+5521971600874",
+      "email": "atendimento@dicro.com.br",
+      "image": [
+        "https://www.dicro.com.br/recepcao-fundo.jpg",
+        "https://www.dicro.com.br/recepcao2.jpg",
+        "https://www.dicro.com.br/fachada2.jpg"
+      ],
+      "logo": "https://www.dicro.com.br/logo-dicro.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Jorge Lima, 3 — Loja A, Centro",
+        "addressLocality": "Mesquita",
+        "addressRegion": "RJ",
+        "postalCode": "26551-230",
+        "addressCountry": "BR"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.dicro.com.br/tratamento-de-canal-mesquita/#servico",
-        "name": "Tratamento de canal",
-        "serviceType": "Tratamento endodôntico",
-        "description": "Avaliação na Dicró Odontologia e, quando indicado, tratamento de canal realizado por profissional parceiro habilitado.",
-        "provider": {"@id": "https://www.dicro.com.br/#clinica"},
-        "areaServed": {"@type": "City", "name": "Mesquita"}
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -22.7826359,
+        "longitude": -43.4275274
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Mesquita",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Rio de Janeiro"
+        }
+      },
+      "founder": {
+        "@id": "https://www.dicro.com.br/#joice-dicro"
+      },
+      "sameAs": [
+        "https://www.instagram.com/dicro.odontologia/",
+        "https://www.google.com/maps/place/?q=place_id:ChIJo-snEwBnmQAR_3cuxIru0TM"
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Dicr%C3%B3%20Odontologia&query_place_id=ChIJo-snEwBnmQAR_3cuxIru0TM",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Agendamento e atendimento",
+        "telephone": "+5521971600874",
+        "email": "atendimento@dicro.com.br",
+        "url": "https://www.dicro.com.br/localizacao/"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.dicro.com.br/#joice-dicro",
+      "name": "Dra. Joice Dicró",
+      "url": "https://www.dicro.com.br/dra-joice-dicro/",
+      "image": "https://www.dicro.com.br/joice.jpg",
+      "description": "Cirurgiã-dentista e responsável técnica da Dicró Odontologia em Mesquita, RJ. CRO-RJ 055701.",
+      "jobTitle": "Cirurgiã-Dentista e responsável técnica",
+      "identifier": "CRO-RJ 055701",
+      "worksFor": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Registro profissional CRO-RJ 055701",
+        "credentialCategory": "Registro profissional",
+        "identifier": "CRO-RJ 055701"
+      },
+      "sameAs": [
+        "https://www.doctoralia.com.br/perfil/joice-dicro"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dicro.com.br/#website",
+      "name": "Dicró Odontologia",
+      "url": "https://www.dicro.com.br/",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.dicro.com.br/tratamento-de-canal-mesquita/#webpage",
+      "url": "https://www.dicro.com.br/tratamento-de-canal-mesquita/",
+      "name": "Tratamento de canal em Mesquita, RJ | Dicró Odontologia",
+      "inLanguage": "pt-BR",
+      "mainEntity": {
+        "@id": "https://www.dicro.com.br/tratamento-de-canal-mesquita/#servico"
+      },
+      "isPartOf": {
+        "@id": "https://www.dicro.com.br/#website"
+      },
+      "about": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "breadcrumb": {
+        "@id": "https://www.dicro.com.br/tratamento-de-canal-mesquita/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.dicro.com.br/tratamento-de-canal-mesquita/#servico",
+      "name": "Avaliação para tratamento de canal",
+      "serviceType": "Tratamento de canal",
+      "description": "Avaliação na clínica e, quando indicado, tratamento de canal realizado por profissional parceiro habilitado.",
+      "url": "https://www.dicro.com.br/tratamento-de-canal-mesquita/",
+      "provider": {
+        "@id": "https://www.dicro.com.br/#clinica"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Mesquita",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Rio de Janeiro"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.dicro.com.br/tratamento-de-canal-mesquita/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.dicro.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tratamento de canal",
+          "item": "https://www.dicro.com.br/tratamento-de-canal-mesquita/"
+        }
+      ]
+    }
+  ]
+}
+</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B7SREJMBQ6"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B7SREJMBQ6');
 
@@ -80,6 +224,7 @@ document.addEventListener('DOMContentLoaded', function() {
   <header><a href="/">Dicró Odontologia</a></header>
   <main>
     <section class="hero">
+  <nav aria-label="Você está aqui" style="font-size:.85rem;margin-bottom:12px"><a href="/" style="color:inherit">Início</a> / <span aria-current="page">Tratamento de canal</span></nav>
       <h1>Tratamento de canal em Mesquita, RJ</h1>
       <p>A avaliação é feita na Dicró Odontologia, no Centro de Mesquita. Quando indicado, o tratamento de canal é realizado por profissional parceiro habilitado.</p>
       <div class="actions">
@@ -114,13 +259,16 @@ document.addEventListener('DOMContentLoaded', function() {
       </section>
       <section>
         <h2>Onde fica a Dicró?</h2>
-        <p>Rua Jorge Lima, 03, Loja A, Centro, Mesquita, RJ, CEP 26551-230, perto da Praça da Telemar e da Estação Mesquita. <a href="/localizacao/">Veja como chegar à clínica</a>.</p>
+        <p>Rua Jorge Lima, 3 — Loja A, Centro — Mesquita/RJ, CEP 26551-230, perto da Praça da Telemar e da Estação Mesquita. <a href="/localizacao/">Veja como chegar à clínica</a>.</p>
       </section>
     </div>
   </main>
   <footer>
+    <p><strong>Dicró Odontologia</strong></p>
+    <p>Rua Jorge Lima, 3 — Loja A, Centro — Mesquita/RJ, CEP 26551-230</p>
+    <p>Segunda a sexta, 9h às 18h · Sábado, 9h às 13h · Domingo: fechado</p>
     <p>Responsável técnica: <a href="/dra-joice-dicro/">Dra. Joice Dicró</a> — Cirurgiã-Dentista · CRO-RJ 055701.</p>
-    <p>WhatsApp: <a href="https://wa.me/5521971600874">(21) 97160-0874</a></p>
+    <p>WhatsApp: <a href="https://wa.me/5521971600874">(21) 97160-0874</a> · E-mail: <a href="mailto:atendimento@dicro.com.br">atendimento@dicro.com.br</a></p>
   </footer>
 </body>
 </html>
