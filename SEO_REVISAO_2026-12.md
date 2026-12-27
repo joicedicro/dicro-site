@@ -1,6 +1,6 @@
 # Auditoria SEO local — Dicró Odontologia
 
-Data da revisão: 27/12/2026. Base inicial auditada: `main`, commit `3cd0c378d798ef6133bbc289d7b1c92736fbe38d`; base final do PR: `8e3b10e2070f7e3877233e125f46a557863994d2`. Os dois commits supervenientes foram incorporados (foto da profissional, metadados de imagem, links de revisão e lastmod já atualizado). Alterações propostas para revisão em PR; não publicar sem aprovação.
+Data da revisão: 27/12/2026. Base inicial auditada: `main`, commit `3cd0c378d798ef6133bbc289d7b1c92736fbe38d`; base final do PR: `317080aa2db37004d41828e34d7317b7baad987d`. Os três commits supervenientes foram incorporados (foto da profissional, dimensões intrínsecas corrigidas, metadados de imagem, links de revisão e lastmod já atualizado). Alterações propostas para revisão em PR; não publicar sem aprovação.
 
 ## Inventário e diagnóstico
 
